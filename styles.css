@@ -56,7 +56,10 @@ a:hover{text-decoration:underline}
 .menu .btn-primary{color:white}
 
 /* -------- Hero -------- */
-.hero{position:relative;padding:80px 0 24px}
+.hero{
+  position:relative;
+  padding:80px 0 24px;
+}
 .hero-inner{display:grid;gap:28px;grid-template-columns:1fr}
 @media(min-width:900px){.hero-inner{grid-template-columns:1.3fr .7fr}}
 .hero-copy h1{font-size: clamp(2rem, 1.2rem + 3vw, 3rem);margin:0 0 12px}
