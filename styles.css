@@ -49,6 +49,7 @@ a:hover{text-decoration:underline}
   border-bottom:1px solid rgba(255,255,255,.06);
 }
 .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{margin-left: -8px;}
 .menu{display:flex;gap:18px;align-items:center}
 .menu a{color:var(--ink);opacity:.9}
 .menu .btn{opacity:1}
@@ -86,6 +87,14 @@ a:hover{text-decoration:underline}
 .card li {
   color: #0b1020;
 }
+.core-capabilities {
+  margin-top: 40px;
+}
+.core-capabilities .list li {
+  color: var(--muted);
+  text-align: justify;
+  margin-bottom: 12px;
+}
 .pill{
   background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));
   border:1px solid rgba(255,255,255,.08);
@@ -111,7 +120,7 @@ a:hover{text-decoration:underline}
 }
 
 /* -------- About -------- */
-.lead{color:var(--muted);max-width:70ch}
+.lead{color:var(--muted);max-width:110ch;text-align:justify}
 
 /* -------- Contact -------- */
 .form .form-row{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
